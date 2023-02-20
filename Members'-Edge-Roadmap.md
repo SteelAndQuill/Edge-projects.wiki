@@ -5,7 +5,12 @@ Members' Edge is a Discord bot coded in Python 3. It's currently member-hosted, 
 
 * Word-detecting chat responses
 * Member quote slash commands
-* "Babe Ruth" slash command
+* FMP commands   
+  * Company Metrics    
+  * Stock Quotes     
+  * Economic Calendar    
+  * 13F/CIK lookups 
+* "Babe Ruth" slash command (Testing ground for the Paper Trading Competition.)
 
 ## Planned Features
 * Paper Trading Competition
