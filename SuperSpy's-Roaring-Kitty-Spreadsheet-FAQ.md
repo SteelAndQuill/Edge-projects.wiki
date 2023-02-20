@@ -1,4 +1,4 @@
-# We get a lot of questions in the Discord server about how the spreadsheet works. Here are the most commonly asked ones.
+## We get a lot of questions in the Discord server about how the spreadsheet works. Here are the most commonly asked ones.
 
 ## How do I...
 
